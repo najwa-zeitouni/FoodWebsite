@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+<header>
+    <div class="header-container center">
+        <div class="navbar">
+            <div class="logo">
+                <img src="./assets/img/logo.jpg" alt="">
+            </div>
+            <nav>
+                <ul id="menulist">
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">SERVICES</a></li>
+                    <li><a href="#">TESTIMONIAL</a></li>
+                    <li><a href="#">BLOG</a></li>
+                </ul>
+            </nav>
+            <span class="fa fa-bars" onclick="menutoggle()"></span>
+        </div>
+        <div class="home flex mtop">
+            <div class="left">
+                <h1>Italian Food</h1>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae, vitae quisquam temporibus omnis enim possimus ab assumenda ipsa officia commodi atque, consectetur suscipit sunt qui?</p>
+                <button>Read More</button>
+            </div>
+            <div class="right">
+                <div class="img">
+                    <img src="./assets/img/h.png" alt="">
+                </div>
+                <div class="img1">
+                    <img src="./assets/img/h2.png" alt="">
+                </div>
+                <div class="img2">
+                    <img src="./assets/img/h3.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<script>
+    var menulist = document.getElementById('menulist');
+    menulist.style.maxHeight = "0px";
+    function menutoggle(){
+        if(menulist.style.maxHeight == "0px"){
+            menulist.style.maxHeight = "200px";
+        }else{
+            menulist.style.maxHeight = "0px";
+        }
+    }
+</script>
+
+<section class="food-items top center">
+    <div class="container">
+        <div class="heading center">
+            <h2>Find Your Best Food</h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Corrupti ab culpa, natus quae pariatur atque minus vel quasi. Aut, quas? Vitae nemo excepturi et accusantium!</p>
+        </div>
+        <div class="content grid mtop text-left">
+            <div class="box">
+                <img src="./assets/img/i1.png" alt="">
+                <h3>Lorem Ipsum</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas impedit quisquam adipisci dicta magni doloribus, eos perferendis illum quos, facere ducimus pariatur distinctio dolorum libero.</p>
+            </div>
+            <div class="box">
+                <img src="./assets/img/i2.png" alt="">
+                <h3>Lorem Ipsum</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas impedit quisquam adipisci dicta magni doloribus, eos perferendis illum quos, facere ducimus pariatur distinctio dolorum libero.</p>
+            </div>
+            <div class="box">
+                <img src="./assets/img/i3.png" alt="">
+                <h3>Lorem Ipsum</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas impedit quisquam adipisci dicta magni doloribus, eos perferendis illum quos, facere ducimus pariatur distinctio dolorum libero.</p>
+            </div>
+        </div>
+        <button class="btn1">Read More</button>
+    </div>
+</section>
+
+<section class="wrapper mtop center">
+    <div class="container">
+        <div class="heading center">
+            <h2>The Restaurant</h2>
+        </div>
+        <div class="text flex text-left">
+            <div class="box">
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni, delectus. Nam odio esse iste accusantium quisquam facere distinctio ad? Placeat sapiente deserunt eius recusandae eveniet.</p>
+            </div>
+            <div class="box">
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Magni, delectus. Nam odio esse iste accusantium quisquam facere distinctio ad? Placeat sapiente deserunt eius recusandae eveniet.</p>
+            </div>
+        </div>
+        <button>Read More</button>
+    </div>
+</section>
+
+<section class="offer mtop center">
+    <div class="container">
+        <div class="box flex">
+            <div class="left">
+                <img src="./assets/img/i1.png" alt="">
+            </div>
+            <div class="right">
+                <h1>Discount up to <br> 50% all excursion</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus vel, dignissimos pariatur voluptatibus quam nobis numquam quia, aspernatur facilis rem corporis explicabo voluptates animi impedit?</p>
+                <button class="btn1">Read More</button>
+            </div>
+        </div>
+        <div class="box1 flex">
+            <div class="left">
+                <img src="./assets/img/i3.png" alt="">
+            </div>
+            <div class="right">
+                <h1>January is Promo <br> buy 1 Get 1 Free!</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus vel, dignissimos pariatur voluptatibus quam nobis numquam quia, aspernatur facilis rem corporis explicabo voluptates animi impedit?</p>
+                <button class="btn1">Read More</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<header class="wrapper1">
+    <div class="container">
+        <div class="heading center">
+            <h2>lorem ipsum sit amet</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae iusto nam voluptatem distinctio praesentium? Rem harum dolor illo provident doloremque autem neque voluptate esse asperiores.</p>
+        </div>
+        <div class="img">
+            <img src="./assets/img/n.png" alt="">
+        </div>
+    </div>
+</header>
+
+<section class="services center top">
+    <div class="container">
+        <div class="content grid">
+            <div class="box">
+                <h2>SERVICES ONE</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo error laboriosam ea ex, beatae aperiam esse, voluptatibus, enim ullam assumenda incidunt? Qui culpa nihil saepe?</p>
+            </div>
+             <div class="box">
+                <h2>SERVICES TWO</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo error laboriosam ea ex, beatae aperiam esse, voluptatibus, enim ullam assumenda incidunt? Qui culpa nihil saepe?</p>
+            </div>
+             <div class="box">
+                <h2>SERVICES THREE</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quo error laboriosam ea ex, beatae aperiam esse, voluptatibus, enim ullam assumenda incidunt? Qui culpa nihil saepe?</p>
+            </div>
+        </div>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius corporis qui repudiandae incidunt in voluptas voluptate et sequi ea fugit!</p>
+        <button class="btn1">View More</button>
+    </div>
+</section>
+
+<section class="newsletter center mtop">
+    <div class="container">
+        <h1>NewsLetter</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi earum distinctio ea, unde officia enim repellendus quis quidem, sit ab consectetur. Sunt velit assumenda voluptatibus.</p>
+        <div class="input flex">
+            <input type="text" placeholder="Your Email">
+            <input type="submit" placeholder="SUBSCRIBE">
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container grid top">
+        <div class="box">
+            <img src="./assets/img/logo.jpg" alt="">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam blanditiis veniam sint qui culpa aliquam, laudantium, dolor laborum nostrum odit ab incidunt maxime adipisci natus?</p>
+            <div class="icon">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+        <div class="box">
+            <h3>About Us</h3>
+            <ul>
+                <li>
+                    History
+                </li>
+                <li>Our Team</li>
+                <li>Brand Guidelines</li>
+                <li>Term & Condition</li>
+                <li>Privacy Policy</li>
+            </ul>
+        </div>
+        <div class="box">
+            <h3>Services</h3>
+            <ul>
+                <li>How To Order</li>
+                <li>Our Product</li>
+                <li>Order Status</li>
+                <li>Promo</li>
+                <li>Payment Methods</li>
+            </ul>
+        </div>
+        <div class="box">
+            <h3>Other</h3>
+            <ul>
+                <li>Contact</li>
+                <li>Help</li>
+                <li>Privacy</li>
+            </ul>
+        </div>
+    </div>
+    <p class="legal">copyright (c) 2025 copyright holder all rights reserved. | this template is made by <i class="fa fa-heart"></i> dots studio.</p>
+</footer>
+</body>
+</html>
